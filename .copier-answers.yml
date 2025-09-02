@@ -1,0 +1,7 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v0.6.0
+_src_path: https://github.com/mbercx/python-copier
+description: Support for AiiDA types in Typer CLIs
+doc_deploy: github
+docs: mkdocs
+package_name: aiida-typer
